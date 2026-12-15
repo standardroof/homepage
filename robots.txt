@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://standardroof.co.kr/sitemap.xml
